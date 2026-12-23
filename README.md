@@ -110,6 +110,12 @@ Current areas of practical development:
 - SIEM deployment and administration
 - Security event monitoring
 - Network discovery and asset management
+
+---
+
+## Network Architecture
+
+![GspTech SOC Lab Architecture](Architecture/cyber12.png)
 - Windows and Linux administration
 - Log analysis and troubleshooting
 - Custom detection rules
