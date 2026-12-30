@@ -87,4 +87,4 @@ No evidence of external compromise was identified from this event.
 The screenshot below shows the Wazuh SIEM detection
 of a controlled Windows failed logon event.
 
-![Wazuh Single Failed Logon Evidence](Wazuh-Single-Failed-Logon-INC-001.webp)
+![Wazuh Windows Failed Logon Alert](Wazuh-Windows-Failed-Logon-Alert.png.png)
