@@ -81,3 +81,10 @@ No evidence of external compromise was identified from this event.
 ## 9. Project Status
 
 **Completed:** Controlled Windows failed logon detection and investigation using the GspTech SOC homelab.
+
+## 10 Evidence
+
+The screenshot below shows the Wazuh SIEM detection
+of a controlled Windows failed logon event.
+
+![Wazuh Single Failed Logon Evidence](Wazuh-Single-Failed-Logon-INC-001.webp)
