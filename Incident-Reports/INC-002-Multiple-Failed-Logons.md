@@ -90,3 +90,9 @@ Further testing will be required to validate the threshold detection behaviour.
 All testing was conducted within the GspTech homelab environment for educational and professional development purposes.
 
 No unauthorised systems or networks were targeted.
+
+## 10. Evidence
+
+The following screenshot shows the five failed logon events detected by Wazuh during the controlled investigation.
+
+![Wazuh Multiple Failed Logons Evidence](Wazuh-Multiple-Failed-Logons-INC-002.png.png)
