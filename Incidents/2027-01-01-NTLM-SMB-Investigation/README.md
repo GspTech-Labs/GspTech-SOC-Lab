@@ -121,3 +121,17 @@ By correlating Wazuh alerts, Windows Security logs and SMB session information, 
 A security alert is an indicator requiring investigation, not automatic proof of an attack.
 
 **GspTech SOC Lab – Practical Security Monitoring and Incident Investigation.**
+
+## 9. Investigation Evidence
+
+### Evidence 1 – Wazuh Security Alert
+
+![Wazuh alert](evidence/screenshots/01-wazuh-alert.png)
+
+### Evidence 2 – Windows Security Event ID 4624
+
+![Windows Event 4624](evidence/screenshots/02-windows-event-4624.png)
+
+### Evidence 3 – Windows SMB Session
+
+![SMB session](evidence/screenshots/03-smb-session.png)
